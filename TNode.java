@@ -9,7 +9,7 @@ public class TNode{
         this.left = left;
         this.right = right;
     }
-
+ //defualt
     public TNode(int val){
         this(val,null,null);
     }
